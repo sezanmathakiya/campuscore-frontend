@@ -26,4 +26,31 @@ dist-ssr
 # Environment configuration
 .env
 .env.*
-!.env.example
+!.env.example*.bak
+*.backup
+*.dump
+*.pem
+*.key
+*.p12
+*.pfx
+playwright-report/
+test-results/
+test-reports/
+backups/
+coverage/
+playwright/.auth/
+
+# Release safety rules
+*.bak
+*.backup
+*.dump
+*.pem
+*.key
+*.p12
+*.pfx
+playwright-report/
+test-results/
+test-reports/
+backups/
+coverage/
+playwright/.auth/
