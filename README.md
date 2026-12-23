@@ -1,5 +1,52 @@
 # CampusCore - Education OS
 
+<!-- LIVE-DEPLOYMENT-START -->
+
+## Live Deployment
+
+![Deployment](https://img.shields.io/badge/Deployment-Live-brightgreen)
+![Live Checks](https://img.shields.io/badge/Live_Checks-11%2F11-success)
+
+| Resource | Link |
+|---|---|
+| Live Application | [Open CampusCore ERP](https://campuscore-frontend-07yo.onrender.com) |
+| Login Page | [CampusCore Login](https://campuscore-frontend-07yo.onrender.com/login) |
+| Backend API | [API Server](https://campuscore-backend-6o0d.onrender.com) |
+| Health Check | [API Health](https://campuscore-backend-6o0d.onrender.com/api/health) |
+| Backend Repository | [Backend Source Code](https://github.com/sezanmathakiya/campuscore-backend/tree/campuscore-erp-development) |
+| Frontend Repository | [Frontend Source Code](https://github.com/sezanmathakiya/campuscore-frontend) |
+
+### Deployment Infrastructure
+
+| Component | Platform |
+|---|---|
+| Frontend | Render Static Site |
+| Backend | Render Web Service |
+| Database | Supabase PostgreSQL |
+| File Storage | Supabase Private Storage |
+| Version Control | GitHub |
+
+### Final Release Verification
+
+| Verification | Result |
+|---|---|
+| Backend regression checks | 290/290 passed |
+| Local browser tests | 27/27 passed |
+| Database migrations | 18 applied |
+| Final live checks | 11/11 passed |
+| SPA routing | Passed |
+| CORS integration | Passed |
+| Admin authentication | Passed |
+| Database connectivity | Passed |
+| Dashboard and logout | Passed |
+
+Verified on 23 December 2026.
+
+Free-tier hosting may introduce cold-start delays. Full production load testing and live regression testing of every ERP module have not been completed.
+
+<!-- LIVE-DEPLOYMENT-END -->
+
+
 CampusCore is a modular college ERP application designed
 to unify academic administration, faculty operations,
 and student services within a single platform.
